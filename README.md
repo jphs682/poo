@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/jp-cybertech-header.svg" alt="poo — identidade visual Cyber Tech" width="100%">
+</p>
+
 # Sistema de Carteirinhas de Associação
 
 ![Java](https://img.shields.io/badge/Java-25-blue?logo=java)
